@@ -1,0 +1,198 @@
+body {
+  margin: 0;
+  background-color: #f5f5ef;
+  color: #17231f;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 7%;
+  background-color: white;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #17231f;
+  font-size: 20px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-decoration: none;
+}
+
+.logo-a {
+  color: #83a52d;
+  font-size: 38px;
+  font-style: italic;
+  font-weight: 900;
+  line-height: 1;
+  text-shadow: 2px 2px #17231f;
+}
+
+nav a {
+  margin-left: 15px;
+  color: #17231f;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #83a52d;
+}
+
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  padding: 50px 7%;
+}
+
+.hero-text,
+.hero-image {
+  width: 50%;
+}
+
+.hero-image {
+  height: 350px;
+  object-fit: cover;
+}
+
+.small-title {
+  color: #718238;
+  font-weight: bold;
+}
+
+h1 {
+  font-size: 52px;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 18px;
+  border: none;
+  background-color: #17231f;
+  color: white;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #35453e;
+}
+
+.section {
+  padding: 45px 7%;
+}
+
+.product-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.product {
+  padding-bottom: 16px;
+  background-color: white;
+}
+
+.product img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+}
+
+.product h3,
+.product p,
+.product strong {
+  margin-left: 14px;
+  margin-right: 14px;
+}
+
+.product p {
+  color: #666;
+}
+
+.product strong {
+  color: #536d18;
+  font-size: 18px;
+}
+
+.note,
+.credit {
+  color: #666;
+  font-size: 13px;
+}
+
+.about {
+  background-color: #e8eadf;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+}
+
+th,
+td {
+  padding: 12px;
+  border: 1px solid #ccc;
+  text-align: left;
+}
+
+.contact {
+  background-color: #e8eadf;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 450px;
+}
+
+input,
+textarea {
+  padding: 10px;
+  border: 1px solid #aaa;
+  font: inherit;
+}
+
+.footer-a {
+  color: #d8f36a;
+  font-size: 24px;
+  font-style: italic;
+  font-weight: bold;
+}
+
+footer {
+  padding: 20px;
+  background-color: #17231f;
+  color: white;
+  text-align: center;
+}
+
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav a {
+    margin: 0 6px;
+  }
+
+  .hero {
+    flex-direction: column;
+  }
+
+  .hero-text,
+  .hero-image {
+    width: 100%;
+  }
+
+  
+}

@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aerovix Sports</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <a class="logo" href="#home" aria-label="Aerovix home">
+      <span class="logo-a">A</span>
+      <span>AEROVIX</span>
+    </a>
+
+    <nav>
+      <a href="#products">Products</a>
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#prices">Prices</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <p class="small-title">SPORTS GEAR FOR EVERY GAME</p>
+        <h1>Get ready.<br>Go further.</h1>
+        <p>
+          Find sportswear and training gear for gymnastics, athletics,
+          gym workouts, football, swimming, and boxing.
+        </p>
+        <a class="button" href="#products">See our products</a>
+      </div>
+      <img
+  class="hero-image"
+  src="https://images.pexels.com/photos/12745676/pexels-photo-12745676.jpeg?auto=compress&cs=tinysrgb&w=1200"
+  alt="Sports shoes, a ball, and dumbbells">
+      
+    </section>
+
+    <section class="section" id="products">
+      <h2>Our Products</h2>
+      <p>Choose your sport and find your gear.</p>
+
+      <div class="product-list">
+        <article class="product">
+          <img
+            src="https://commons.wikimedia.org/wiki/Special:FilePath/Vault-YOGArtisticGymnastics-BishanSportsHall-Singapore-20100816-06b.jpg"
+            alt="Boy performing a gymnastics vault">
+          <h3>Gymnastics Leotard</h3>
+          <p>Stretchy and comfortable for practice.</p>
+          <strong>₹1,299</strong>
+        </article>
+
+        <article class="product">
+          <img
+            src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=80"
+            alt="Runner training outdoors">
+          <h3>Athletics Running Top</h3>
+          <p>Lightweight top for running.</p>
+          <strong>₹899</strong>
+        </article>
+
+        <article class="product">
+          <img
+            src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?auto=format&fit=crop&w=800&q=80"
+            alt="Athlete training with weights">
+          <h3>Gym Training Set</h3>
+          <p>Training top and shorts.</p>
+          <strong>₹1,499</strong>
+        </article>
+
+        <article class="product">
+          <img
+            src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=800&q=80"
+            alt="Football on a field">
+          <h3>Football Jersey</h3>
+          <p>Comfortable jersey for practice and matches.</p>
+          <strong>₹999</strong>
+        </article>
+
+        <article class="product">
+          <img
+            src="https://images.unsplash.com/photo-1530549387789-4c1017266635?auto=format&fit=crop&w=800&q=80"
+            alt="Swimming pool">
+          <h3>Swimming Suit</h3>
+          <p>Swimwear for pool training.</p>
+          <strong>₹1,199</strong>
+        </article>
+
+        <article class="product">
+          <img
+            src="https://images.unsplash.com/photo-1549719386-74dfcbf7dbed?auto=format&fit=crop&w=800&q=80"
+            alt="Boxing gloves">
+          <h3>Boxing Gloves</h3>
+          <p>Gloves for boxing practice.</p>
+          <strong>₹1,799</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <h2>About Aerovix</h2>
+      <p>
+        Aerovix is a sportswear brand idea for athletes and teams.
+        We offer gear for gymnastics, athletics, gym training, football,
+        swimming, and boxing.
+      </p>
+    </section>
+
+    <section class="section" id="prices">
+      <h2>Product Prices</h2>
+      <table>
+        <tr>
+          <th>Product</th>
+          <th>Price</th>
+        </tr>
+        <tr>
+          <td>Gymnastics Leotard</td>
+          <td>₹1,299</td>
+        </tr>
+        <tr>
+          <td>Athletics Running Top</td>
+          <td>₹899</td>
+        </tr>
+        <tr>
+          <td>Gym Training Set</td>
+          <td>₹1,499</td>
+        </tr>
+        <tr>
+          <td>Football Jersey</td>
+          <td>₹999</td>
+        </tr>
+        <tr>
+          <td>Swimming Suit</td>
+          <td>₹1,199</td>
+        </tr>
+        <tr>
+          <td>Boxing Gloves</td>
+          <td>₹1,799</td>
+        </tr>
+      </table>
+      <p class="note">Sample prices for this student project.</p>
+    </section>
+
+    <section class="section contact" id="contact">
+      <h2>Contact Us</h2>
+
+      <form id="contactForm">
+        <label for="name">Your name</label>
+        <input id="name" type="text" required>
+
+        <label for="email">Your email</label>
+        <input id="email" type="email" required>
+
+        <label for="message">Your message</label>
+        <textarea id="message" rows="4" required></textarea>
+
+        <button class="button" type="submit">Send message</button>
+      </form>
+
+      <p id="result"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p><span class="footer-a">A</span> AEROVIX — Sports gear for every game.</p>
+  </footer>
+
+</body>
+</html>
